@@ -10,5 +10,4 @@ I’ve worked on compiler development and now am a streaming-media service devel
 - ⚡ High-Performance Computing
 
 ## Contact Information
-- [Personal Website](https://krito2023.com/) 🌐
 - Gmail: krito2023@gmail.com 🐦
